@@ -36,3 +36,27 @@ const myfunction=function(){
 console.log(typeof myfunction);
 
 
+//+++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// Stack(primitive) , Heap(non-primitive)
+
+let myyoutubename="hiteshchoudhary"
+
+let anothername=myyoutubename
+anothername="chaiaurcode"
+
+console.log(myyoutubename);
+console.log(anothername);
+
+let userone ={
+    email:"user@hj",
+    upi:"user@ybl"
+}
+
+let usertwo =userone
+usertwo.email="hitesh@google"
+
+console.log(userone.email);
+console.log(usertwo.email); 
+
+
